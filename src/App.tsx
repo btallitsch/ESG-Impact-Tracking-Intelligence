@@ -9,7 +9,6 @@ import { IntelligencePage } from '@/components/ai/IntelligencePage';
 import { ReportsPage } from '@/components/reports/ReportsPage';
 import { AlertsPage } from '@/components/alerts/AlertsPage';
 import { SettingsPage } from '@/components/shared/SettingsPage';
-import { generateSeedData } from '@/utils/seedData';
 import { clearState } from '@/utils/storage';
 
 export function App() {

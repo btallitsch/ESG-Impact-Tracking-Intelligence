@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { AppState, ReportFramework } from '@/types';
+import type { AppState } from '@/types';
 import { generateInsights, getAIActionSuggestions } from '@/services/aiService';
 import { detectComplianceRisks } from '@/utils/esgCalculators';
 import { riskColor, riskLabel, categoryLabel, formatDateTime } from '@/utils/formatters';

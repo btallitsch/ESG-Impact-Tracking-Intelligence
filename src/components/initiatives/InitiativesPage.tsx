@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { Initiative, AppState } from '@/types';
 import { createInitiative, updateInitiative, toggleMilestone } from '@/services/initiativeService';
 import {
-  formatDate, initiativeStatusLabel, categoryLabel, formatPercent, formatCurrency
+  formatDate, initiativeStatusLabel, formatPercent, formatCurrency
 } from '@/utils/formatters';
 import { CategoryBadge } from '@/components/audits/AuditsPage';
 import { InitiativeFormModal } from './InitiativeFormModal';
